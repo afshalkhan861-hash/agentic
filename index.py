@@ -31,4 +31,3 @@ cast = str(input("input your cast: "))
 full_name = fname + " " + lname
 
 print(full_name) 
-D

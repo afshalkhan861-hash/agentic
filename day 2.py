@@ -23,10 +23,10 @@
 def make_profile(name,age,city,qualification,subject):
     profile = {'name':name,'age':age,'city':city,'qualification':qualification,'subject':subject}
     return profile
-name = input("enter name :")
+name = input("enter name :")        
 age = input("enter age: ")
-city = input("enter city: ")  
-qualification = input("enter qualification: ") 
+city = input("enter city: ")      
+qualification = input("enter qualification: ")  
 subject = input("enter subject : ")
 make_profile(name,age,city,qualification,subject)
 def make_profile(name,age,city,qualification,subject,*other_info):           
@@ -36,7 +36,6 @@ make_profile('usman', 20 , 'karachi' , 'graduate' , 'AI' , 'male' , 'love to hav
 profiles = []                                                                                           
 
 while True:
-
     name  = input("enter your name : or press q to quit")    
 
     if name =='q':

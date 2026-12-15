@@ -26,9 +26,24 @@
 # avg()
 # avg()
 # avg()
-f = open ('myfile.txt', 'w') as f:
-f.write("m afshal khan /n ")
-f.write('here')
-with open ("newfile.txt", 'w') as f :
-    f.write('my new line')
-    # mode, mood
+# f = open ('myfile.txt', 'w') as f:
+# f.write("m afshal khan /n ")
+# f.write('here')
+# with open ("newfile.txt", 'w') as f :
+#     f.write('my new line')
+# #     # mode, mood
+# def sum ():
+#     a=int(input("enter 1st num: "))
+#     b=int(input("enter 2nd num: "))
+#     sum = a+b
+#     print(sum)
+# sum()
+# print("thnx")
+# sum()
+# print("thnx")
+# def greet (name):
+#     print("good morning", name)
+
+# greet('afshal','thank u')
+print("a" ,end="")
+print('b')

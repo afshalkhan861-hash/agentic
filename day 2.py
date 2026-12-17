@@ -36,13 +36,13 @@ make_profile('usman', 20 , 'karachi' , 'graduate' , 'AI' , 'male' , 'love to hav
 profiles = []                                                                                           
 
 while True:
-    name  = input("enter your name : or press q to quit")    
+    name  = input("enter your name : or press q to quit")
 
     if name =='q':
 
         break
 
-    name = input("enter name :")
+    name = input("enter name :") 
 
     age = input("enter age: ")
 

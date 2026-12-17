@@ -50,19 +50,19 @@
 # class of oops
 # pillars of oops
 # encapsulation,inheritance,polymorphism,abstraction
-from dataclasses import dataclass
-@dataclass
-class Doctor:
-    # public
-    Name : str
-    speacialization : str
-    # private
-    __fee : int
-    __age : int
-    def get_age(self):
-        return self.__age
-    def set_age(self, new_age):
-        if new_age>0 and new_age<=100:
-            self.__age
-d1 = Doctor('afshal','eye',2000,17)
-print(d1)
+# from dataclasses import dataclass
+# @dataclass
+# class Doctor:
+#     # public
+#     Name : str
+#     speacialization : str
+#     # private
+#     __fee : int
+#     __age : int
+#     def get_age(self):
+#         return self.__age
+#     def set_age(self, new_age):
+#         if new_age>0 and new_age<=100:
+#             self.__age
+# d1 = Doctor('afshal','eye',2000,17)
+# print(d1)
